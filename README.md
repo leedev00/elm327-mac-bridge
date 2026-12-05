@@ -60,4 +60,4 @@ A car cranked but wouldn't start. The usual suspect for that model was the anti-
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Apache 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
